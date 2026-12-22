@@ -3,27 +3,27 @@
 class Commitsmith < Formula
   desc "Write commit messages for uncommitted changes with Claude Code or Codex"
   homepage "https://github.com/vijay-kartik/commitsmith"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/vijay-kartik/commitsmith/releases/download/v0.2.0/smith-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "02f1b86cb4839d38f65eab96a75b28fb938a8ca34ca70977e2464c0c5ad1dc01"
+      url "https://github.com/vijay-kartik/commitsmith/releases/download/v0.3.0/smith-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8ca387687355504d41e354b80ed98e9d5e4edc1bf257e06d7200a13f5aa20bd0"
     end
     on_intel do
-      url "https://github.com/vijay-kartik/commitsmith/releases/download/v0.2.0/smith-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "172a000adca8a755f7e0f9a074c1fdb98542fa31bd5bc0a299ebcb88e194c7b7"
+      url "https://github.com/vijay-kartik/commitsmith/releases/download/v0.3.0/smith-0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "ced475fb88ecc1279ab22d3015205a36ccd812185b7c568a5ea1141d397bd712"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/vijay-kartik/commitsmith/releases/download/v0.2.0/smith-0.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "63f35bec46a69098e14c36cd828b2a1ccbacdb76cc9565f37aa5c601eec0e521"
+      url "https://github.com/vijay-kartik/commitsmith/releases/download/v0.3.0/smith-0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "fe326e687ac1c17284968ee9cbc81a05dedbe7b2f100cb4170ffe13dbf76c8eb"
     end
     on_intel do
-      url "https://github.com/vijay-kartik/commitsmith/releases/download/v0.2.0/smith-0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "29049328aaf0416dc1be935cf417730a6d681c7ef54a636bd8351b84e67900c4"
+      url "https://github.com/vijay-kartik/commitsmith/releases/download/v0.3.0/smith-0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "96005b72de5ad336ddc0426e42b342756fb3ca8c3df360308ef84152bf597617"
     end
   end
 
